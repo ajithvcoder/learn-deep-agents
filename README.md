@@ -7,3 +7,6 @@
 4. Sub agents Usage
 5. React agent creation and usage
 
+TODO:
+- Middleware
+- Memory in detail usage
